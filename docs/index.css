@@ -9,7 +9,7 @@
     max-width : 860px ;  
     margin : 0 auto ; 
     height : 10000px ; 
-    background-color: gray; /* 추후변경 */  
+    background-color: #fff; /* 추후변경 */  
 }
 
 
@@ -20,6 +20,10 @@
 .title h3 {
     font-size : 60px ; 
 }
+
+
+
+
 
 
 header{
